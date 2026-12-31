@@ -15,6 +15,6 @@ Maintained by [@fuckahhbs](https://github.com/fuckahhbs).
 
 This build adds beat-synced visualizers, cover-art color palettes, similar-song queueing after search, adaptive Windows rendering, and genre-aware automatic EQ selection when the EQ is flat. A manually chosen EQ preset is kept.
 
-Download the latest Windows package from the [community website](https://bloodify-windows-community.carefulperiwinkle128.chatgpt.site/).
+Download the latest Windows package from the [community website](https://bloodifywindows.com/).
 
 Original authors and contributors remain credited under the MIT license.
